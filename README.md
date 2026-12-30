@@ -15,5 +15,3 @@ Run the scripts from this folder. Only base R is needed.
 The full simulation takes about one hour on 4 cores. The results are already in `results/`, so `make_table1.R` can be run alone. For a shorter run, reduce `n_rep` in `run_simulation.R`; this overwrites `results/raw_results.csv`.
 
 In the results, `alpha0`, `alpha0.5` and `alpha1` are the Original, Half-tempered and Full-tempered PR, and `Std` is the Original PR applied to the standardized responses.
-
-Two numerical details: 1e-8 is added to the diagonal of the sample response covariance when alpha > 0, and a small random perturbation is added to the projected responses to break ties before slicing.
